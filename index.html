@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mcla Tables — Handcrafted tables for modern Indian homes</title>
+  <meta name="description" content="Mcla Tables: solid-wood dining, coffee, study, console, side, bar and outdoor tables. Handcrafted in India. Honest prices in ₹, delivered pan-India.">
+  <meta name="theme-color" content="#f6f1e7">
+
+  <!-- Social -->
+  <meta property="og:title" content="Mcla Tables — Handcrafted tables for modern Indian homes">
+  <meta property="og:description" content="Solid-wood tables, made by hand in India. Honest prices in ₹, delivered pan-India.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mcla-tables.in/">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fonts: preconnect early, then load non-blocking so they never block paint.
+       System stack is the primary; webfonts enhance once available. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap"></noscript>
+
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%97%86%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip-link" href="#shop">Skip to collection</a>
+
+  <header class="site-header" role="banner">
+    <nav class="nav" aria-label="Primary">
+      <a href="#" class="brand" aria-label="Mcla Tables home">
+        <span class="brand-mark" aria-hidden="true">◆</span>
+        <span class="brand-name">Mcla Tables</span>
+      </a>
+      <ul class="nav-links" role="list">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">Our Craft</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#shop" class="nav-cta">Browse Collection</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="eyebrow">Handcrafted in India · Since 2024</p>
+        <h1 id="hero-title">Tables that tell a story.</h1>
+        <p class="hero-lede">
+          Solid wood, slow joinery, and honest prices in&nbsp;₹. Built for
+          everyday life in Indian homes.
+        </p>
+        <div class="hero-ctas">
+          <a href="#shop" class="btn btn-primary">Explore the Collection</a>
+          <a href="#about" class="btn btn-ghost">Our Craft <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="hero-stats" role="list">
+          <li><strong>12+</strong><span>Wood species</span></li>
+          <li><strong>50+</strong><span>Designs</span></li>
+          <li><strong>Pan-India</strong><span>Delivery</span></li>
+        </ul>
+      </div>
+      <div class="hero-art" role="img" aria-label="Hero — warm wood tones of a hand-finished table surface"></div>
+    </section>
+
+    <!-- SHOP / CATALOG -->
+    <section class="filters" id="shop" aria-labelledby="shop-title">
+      <div class="filters-inner">
+        <h2 id="shop-title" class="section-title">The Collection</h2>
+        <p class="section-sub">Every piece is one-of-a-kind. Pick a category to begin.</p>
+
+        <div class="filter-bar" role="tablist" aria-label="Category filter">
+          <button class="chip is-active" data-filter="all" role="tab" aria-selected="true" type="button">All</button>
+          <button class="chip" data-filter="dining" role="tab" aria-selected="false" type="button">Dining</button>
+          <button class="chip" data-filter="coffee" role="tab" aria-selected="false" type="button">Coffee</button>
+          <button class="chip" data-filter="side"   role="tab" aria-selected="false" type="button">Side</button>
+          <button class="chip" data-filter="console" role="tab" aria-selected="false" type="button">Console</button>
+          <button class="chip" data-filter="study"  role="tab" aria-selected="false" type="button">Study</button>
+          <button class="chip" data-filter="bar"    role="tab" aria-selected="false" type="button">Bar</button>
+          <button class="chip" data-filter="outdoor" role="tab" aria-selected="false" type="button">Outdoor</button>
+        </div>
+
+        <p class="filter-status sr-only" role="status" aria-live="polite"></p>
+
+        <div class="grid" id="product-grid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ABOUT / CRAFT -->
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="about-inner">
+        <p class="eyebrow">Our Craft</p>
+        <h2 id="about-title" class="section-title">Made by hand, sized for real homes.</h2>
+        <p class="about-body">
+          Each table starts as a sawn plank in our partner workshop in
+          Bengaluru, and ends in the room where you'll eat, work, and gather.
+          We work with FSC-certified Indian hardwoods — sheesham, mango, teak,
+          and reclaimed pine — and finish every surface with food-safe oils.
+          No veneers, no MDF, no shortcuts.
+        </p>
+        <ul class="about-pillars" role="list">
+          <li>
+            <h3>Solid hardwood</h3>
+            <p>Carries a lifetime structural warranty.</p>
+          </li>
+          <li>
+            <h3>Honest pricing</h3>
+            <p>Direct from workshop, no middlemen.</p>
+          </li>
+          <li>
+            <h3>Pan-India delivery</h3>
+            <p>Flat ₹1,500 shipping anywhere in India.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="contact-inner">
+        <h2 id="contact-title" class="section-title">Visit the workshop.</h2>
+        <p class="contact-body">
+          Custom sizes, finishes, and bulk orders for restaurants and offices.
+          Drop a line and we'll respond within a day.
+        </p>
+        <a href="mailto:hello@mcla-tables.in" class="btn btn-primary">hello@mcla-tables.in</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <p><strong>Mcla Tables</strong> · A Mcla Bytes brand</p>
+      <p>Handcrafted in India. Prices in ₹ inclusive of GST.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
